@@ -108,6 +108,7 @@
   {"cat":"whisky","cty":"JAPAN","area":"NAGANO","pref":"長野","dist":"信州駒ヶ岳蒸溜所","nj":"マルス 繋 (つなぐ)","ne":"Mars Tsunagu","p":1500,"so":false},
   {"cat":"whisky","cty":"JAPAN","area":"NAGANO","pref":"長野","dist":"信州駒ヶ岳蒸溜所","nj":"マルス 越百","ne":"Mars Cosmo","p":1300,"so":false},
   {"cat":"whisky","cty":"JAPAN","area":"NAGANO","pref":"長野","dist":"信州駒ヶ岳蒸溜所","nj":"マルスモルテージディスティラリーズオリジナル","ne":"Mars Maltage “Distilleries Original”","p":1700,"so":false},
+  {"cat":"whisky","cty":"JAPAN","area":"NAGANO","pref":"長野","dist":"信州駒ヶ岳蒸溜所","nj":"駒ヶ岳 Peated Sherry","ne":"Komagatake Peated Sherry","p":1500,"so":false},
   {"cat":"whisky","cty":"JAPAN","area":"NAGANO","pref":"長野","dist":"信州駒ヶ岳蒸溜所","nj":"駒ヶ岳 ダブルセラーズ Bottled in 2019","ne":"Komagatake Double Cellars Bottled in 2019","p":2200,"so":false},
   {"cat":"whisky","cty":"JAPAN","area":"GIFU","pref":"岐阜","dist":"飛騨高山蒸溜所","nj":"飛騨高山蒸溜所（商品未入荷）","ne":"Hida Takayama Distillery (Not Yet Stocked)","p":0,"so":true},
   {"cat":"whisky","cty":"JAPAN","area":"GIFU","pref":"岐阜","dist":"養老蒸留所","nj":"養老蒸留所（商品未入荷）","ne":"Yoro Distillery (Not Yet Stocked)","p":0,"so":true},
