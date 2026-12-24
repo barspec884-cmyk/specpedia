@@ -161,6 +161,7 @@
   {"cat":"whisky","cty":"JAPAN","area":"HYOGO","pref":"兵庫","dist":"江井ヶ嶋蒸溜所","nj":"江井ヶ嶋 SEXTET","ne":"Eigashima SEXTET","p":1400,"so":false},
   {"cat":"whisky","cty":"JAPAN","area":"HYOGO","pref":"兵庫","dist":"海峡蒸溜所","nj":"波門崎 ピュアモルトウイスキー","ne":"Hatozaki Small Batch Pure Malt","p":1300,"so":false},
   {"cat":"whisky","cty":"JAPAN","area":"HYOGO","pref":"兵庫","dist":"海峡蒸溜所","nj":"波門崎　梅酒カスクフィニッシュ","ne":"Hatozaki Plum Liqueur Cask Finish","p":1300,"so":false},
+  {"cat":"whisky","cty":"JAPAN","area":"HYOGO","pref":"兵庫","dist":"養父蒸溜所","nj":"養父 シングルモルトウイスキー","ne":"YABU Single Malt Whisky","p":1700,"so":false},
   {"cat":"whisky","cty":"JAPAN","area":"HYOGO","pref":"兵庫","dist":"江井ヶ嶋蒸溜所","nj":"あかし 日本酒カスク 3Y","ne":"Akashi Sake Cask 3 Years","p":2100,"so":true},
   {"cat":"whisky","cty":"JAPAN","area":"WAKAYAMA","pref":"和歌山","dist":"紀州熊野蒸溜所","nj":"紀州熊野蒸溜所（商品未入荷）","ne":"Kishu Kumano Distillery (Not Yet Stocked)","p":0,"so":true},
   {"cat":"whisky","cty":"JAPAN","area":"TOTTORI","pref":"鳥取","dist":"マツイ蒸溜所","nj":"林太郎 シェリー","ne":"Rintaro Sherry","p":2200,"so":false},
